@@ -9,7 +9,6 @@
 using namespace std;
 using namespace std::chrono_literals;
 
-// Enum for Emotion Types
 enum class EmotionType { POSITIVE, NEGATIVE, NEUTRAL, UNKNOWN };
 
 map<string, EmotionType> emotionMap = {
